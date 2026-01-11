@@ -1,0 +1,20 @@
+{
+    "display": "Optimize Route",
+    "fields": {
+        "AAA": {
+            "caption": "Consider Traffic",
+            "name": "consider_traffic",
+            "rank": 0,
+            "editor": "Checkbox",
+            "default_val": true
+        },
+        "AAB": {
+            "caption": "Respect Priorities",
+            "name": "respect_priorities",
+            "rank": 1,
+            "editor": "Checkbox",
+            "default_val": true,
+            "doc": "When enabled, high priority stops will be visited earlier in the route"
+        }
+    }
+}

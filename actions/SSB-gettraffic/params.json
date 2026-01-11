@@ -1,0 +1,89 @@
+{
+    "display": "Get Traffic Intelligence (Gemini)",
+    "fields": {
+        "AAA": {
+            "caption": "City/Region",
+            "name": "city",
+            "rank": 0,
+            "editor": "DynamicValue",
+            "value": "text",
+            "doc": "City or region to check for traffic conditions"
+        },
+        "AAB": {
+            "caption": "Route Stops JSON (Optional)",
+            "name": "stops_json",
+            "rank": 1,
+            "editor": "DynamicValue",
+            "value": "text",
+            "optional": true,
+            "doc": "JSON array of route stops to analyze for impacts"
+        },
+        "AAC": {
+            "caption": "Include Road Closures",
+            "name": "include_closures",
+            "rank": 2,
+            "editor": "Checkbox",
+            "default_val": true
+        },
+        "AAD": {
+            "caption": "Include Accidents",
+            "name": "include_accidents",
+            "rank": 3,
+            "editor": "Checkbox",
+            "default_val": true
+        },
+        "AAE": {
+            "caption": "Include Construction",
+            "name": "include_construction",
+            "rank": 4,
+            "editor": "Checkbox",
+            "default_val": true
+        }
+    },
+    "return_value": {
+        "AAA": {
+            "caption": "Traffic Alerts JSON",
+            "name": "traffic_alerts",
+            "rank": 0,
+            "value": "text",
+            "doc": "JSON array of traffic alerts with type, description, location, and severity"
+        },
+        "AAB": {
+            "caption": "Summary",
+            "name": "summary",
+            "rank": 1,
+            "value": "text"
+        },
+        "AAC": {
+            "caption": "Route Impact Analysis",
+            "name": "route_impact",
+            "rank": 2,
+            "value": "text"
+        },
+        "AAD": {
+            "caption": "Suggested Detours JSON",
+            "name": "suggested_detours",
+            "rank": 3,
+            "value": "text"
+        },
+        "AAE": {
+            "caption": "Grounding Sources JSON",
+            "name": "grounding_sources",
+            "rank": 4,
+            "value": "text",
+            "doc": "URLs from Google Search grounding"
+        },
+        "AAF": {
+            "caption": "Success",
+            "name": "success",
+            "rank": 5,
+            "value": "boolean"
+        },
+        "AAG": {
+            "caption": "Error Message",
+            "name": "error_message",
+            "rank": 6,
+            "value": "text"
+        }
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "display": "Geocode Address (Server)",
+    "fields": {
+        "AAA": {
+            "caption": "Address",
+            "name": "address",
+            "rank": 0,
+            "editor": "DynamicValue",
+            "value": "text"
+        },
+        "AAB": {
+            "caption": "Use Google Maps (vs Nominatim)",
+            "name": "use_google",
+            "rank": 1,
+            "editor": "Checkbox",
+            "default_val": false,
+            "doc": "Enable to use Google Maps Geocoding API (requires API key)"
+        }
+    },
+    "return_value": {
+        "AAA": {
+            "caption": "Latitude",
+            "name": "latitude",
+            "rank": 0,
+            "value": "number"
+        },
+        "AAB": {
+            "caption": "Longitude",
+            "name": "longitude",
+            "rank": 1,
+            "value": "number"
+        },
+        "AAC": {
+            "caption": "Formatted Address",
+            "name": "formatted_address",
+            "rank": 2,
+            "value": "text"
+        },
+        "AAD": {
+            "caption": "Success",
+            "name": "success",
+            "rank": 3,
+            "value": "boolean"
+        },
+        "AAE": {
+            "caption": "Error Message",
+            "name": "error_message",
+            "rank": 4,
+            "value": "text"
+        }
+    }
+}

@@ -1,0 +1,339 @@
+{
+    "add_is_visible": true,
+    "category": "visual elements",
+    "default_dim": {
+        "height": 700,
+        "width": 1200
+    },
+    "display": "Tour Planner Pro",
+    "icon": "ion-map",
+    "platform_type": "web",
+    "fields": {
+        "AAD": {
+            "caption": "Hub Address (Start/End)",
+            "name": "hub_address",
+            "rank": 0,
+            "editor": "DynamicValue",
+            "value": "text"
+        },
+        "AAE": {
+            "caption": "Hub Latitude",
+            "name": "hub_lat",
+            "rank": 1,
+            "editor": "DynamicValue",
+            "value": "number"
+        },
+        "AAF": {
+            "caption": "Hub Longitude",
+            "name": "hub_lng",
+            "rank": 2,
+            "editor": "DynamicValue",
+            "value": "number"
+        },
+        "AAG": {
+            "caption": "Initial Stops (JSON Array)",
+            "name": "initial_stops",
+            "rank": 3,
+            "editor": "DynamicValue",
+            "value": "text",
+            "doc": "JSON array of stops: [{\"id\": \"1\", \"address\": \"...\", \"lat\": 0, \"lng\": 0, \"priority\": 1, \"notes\": \"\", \"status\": \"pending\"}]"
+        },
+        "AAH": {
+            "caption": "Initial Manifests (JSON Array)",
+            "name": "initial_manifests",
+            "rank": 4,
+            "editor": "DynamicValue",
+            "value": "text",
+            "doc": "JSON array of manifests: [{\"id\": \"1\", \"name\": \"...\", \"status\": \"Draft|Active|Completed\", \"stops\": [...]}]"
+        },
+        "AAI": {
+            "caption": "Drivers List (JSON Array)",
+            "name": "drivers_list",
+            "rank": 5,
+            "editor": "DynamicValue",
+            "value": "text",
+            "doc": "JSON array of drivers: [{\"id\": \"1\", \"name\": \"John Doe\", \"vehicle\": \"...\"}]"
+        },
+        "AAJ": {
+            "caption": "Default Map Zoom",
+            "name": "default_zoom",
+            "rank": 6,
+            "editor": "StaticNumber",
+            "default_val": 12
+        },
+        "AAK": {
+            "caption": "Show Manifest Sidebar",
+            "name": "show_sidebar",
+            "rank": 7,
+            "editor": "Checkbox",
+            "default_val": true
+        },
+        "AAL": {
+            "caption": "Show Timeline View",
+            "name": "show_timeline",
+            "rank": 8,
+            "editor": "Checkbox",
+            "default_val": true
+        },
+        "AAM": {
+            "caption": "Enable Sandbox Mode",
+            "name": "sandbox_mode",
+            "rank": 9,
+            "editor": "Checkbox",
+            "default_val": false,
+            "doc": "When enabled, data is stored locally instead of syncing with Bubble backend"
+        },
+        "AAN": {
+            "caption": "Read-Only Mode",
+            "name": "read_only",
+            "rank": 10,
+            "editor": "Checkbox",
+            "default_val": false
+        },
+        "AAO": {
+            "caption": "Primary Color",
+            "name": "primary_color",
+            "rank": 11,
+            "editor": "Color",
+            "default_val": "#2c3dfe"
+        },
+        "AAP": {
+            "caption": "Success Color",
+            "name": "success_color",
+            "rank": 12,
+            "editor": "Color",
+            "default_val": "#BBFE2A"
+        },
+        "AAQ": {
+            "caption": "Destructive Color",
+            "name": "destructive_color",
+            "rank": 13,
+            "editor": "Color",
+            "default_val": "#D57201"
+        },
+        "AAR": {
+            "caption": "Show Traffic Layer",
+            "name": "show_traffic",
+            "rank": 14,
+            "editor": "Checkbox",
+            "default_val": true
+        },
+        "AAS": {
+            "caption": "City for Traffic Intelligence",
+            "name": "traffic_city",
+            "rank": 15,
+            "editor": "DynamicValue",
+            "value": "text"
+        },
+        "AAT": {
+            "caption": "OSRM Server URL",
+            "name": "osrm_url",
+            "rank": 16,
+            "editor": "DynamicValue",
+            "value": "text",
+            "default_val": "https://router.project-osrm.org"
+        },
+        "AAU": {
+            "caption": "Bubble Data Type for Manifests",
+            "name": "bubble_manifest_type",
+            "rank": 17,
+            "editor": "DynamicValue",
+            "value": "text"
+        },
+        "AAV": {
+            "caption": "Bubble Data Type for Stops",
+            "name": "bubble_stop_type",
+            "rank": 18,
+            "editor": "DynamicValue",
+            "value": "text"
+        }
+    },
+    "events": {
+        "EVT01": {
+            "caption": "Route Optimized",
+            "name": "route_optimized"
+        },
+        "EVT02": {
+            "caption": "Stop Added",
+            "name": "stop_added"
+        },
+        "EVT03": {
+            "caption": "Stop Removed",
+            "name": "stop_removed"
+        },
+        "EVT04": {
+            "caption": "Stop Reordered",
+            "name": "stop_reordered"
+        },
+        "EVT05": {
+            "caption": "Manifest Selected",
+            "name": "manifest_selected"
+        },
+        "EVT06": {
+            "caption": "Manifest Locked",
+            "name": "manifest_locked"
+        },
+        "EVT07": {
+            "caption": "Driver Assigned",
+            "name": "driver_assigned"
+        },
+        "EVT08": {
+            "caption": "Stop Status Changed",
+            "name": "stop_status_changed"
+        },
+        "EVT09": {
+            "caption": "Traffic Alert Received",
+            "name": "traffic_alert"
+        },
+        "EVT10": {
+            "caption": "Geocoding Complete",
+            "name": "geocoding_complete"
+        },
+        "EVT11": {
+            "caption": "Data Synced",
+            "name": "data_synced"
+        },
+        "EVT12": {
+            "caption": "Error Occurred",
+            "name": "error_occurred"
+        },
+        "EVT13": {
+            "caption": "Stop Clicked",
+            "name": "stop_clicked"
+        },
+        "EVT14": {
+            "caption": "Map Marker Clicked",
+            "name": "marker_clicked"
+        }
+    },
+    "states": {
+        "STA01": {
+            "caption": "Current Stops (JSON)",
+            "name": "current_stops",
+            "value": "text",
+            "initialization_code": {
+                "fn": "function(properties, context) { return '[]'; }"
+            }
+        },
+        "STA02": {
+            "caption": "Optimized Route (JSON)",
+            "name": "optimized_route",
+            "value": "text",
+            "initialization_code": {
+                "fn": "function(properties, context) { return '{}'; }"
+            }
+        },
+        "STA03": {
+            "caption": "All Manifests (JSON)",
+            "name": "all_manifests",
+            "value": "text",
+            "initialization_code": {
+                "fn": "function(properties, context) { return '[]'; }"
+            }
+        },
+        "STA04": {
+            "caption": "Active Manifest ID",
+            "name": "active_manifest_id",
+            "value": "text",
+            "initialization_code": {
+                "fn": "function(properties, context) { return ''; }"
+            }
+        },
+        "STA05": {
+            "caption": "Active Manifest Name",
+            "name": "active_manifest_name",
+            "value": "text",
+            "initialization_code": {
+                "fn": "function(properties, context) { return ''; }"
+            }
+        },
+        "STA06": {
+            "caption": "Traffic Alerts (JSON)",
+            "name": "traffic_alerts",
+            "value": "text",
+            "initialization_code": {
+                "fn": "function(properties, context) { return '[]'; }"
+            }
+        },
+        "STA07": {
+            "caption": "Completion Progress (%)",
+            "name": "completion_progress",
+            "value": "number",
+            "initialization_code": {
+                "fn": "function(properties, context) { return 0; }"
+            }
+        },
+        "STA08": {
+            "caption": "Is Locked",
+            "name": "is_locked",
+            "value": "boolean",
+            "initialization_code": {
+                "fn": "function(properties, context) { return false; }"
+            }
+        },
+        "STA09": {
+            "caption": "Grounding Sources (JSON)",
+            "name": "grounding_sources",
+            "value": "text",
+            "initialization_code": {
+                "fn": "function(properties, context) { return '[]'; }"
+            }
+        },
+        "STA10": {
+            "caption": "Total Distance (km)",
+            "name": "total_distance",
+            "value": "number",
+            "initialization_code": {
+                "fn": "function(properties, context) { return 0; }"
+            }
+        },
+        "STA11": {
+            "caption": "Total Duration (minutes)",
+            "name": "total_duration",
+            "value": "number",
+            "initialization_code": {
+                "fn": "function(properties, context) { return 0; }"
+            }
+        },
+        "STA12": {
+            "caption": "Selected Stop ID",
+            "name": "selected_stop_id",
+            "value": "text",
+            "initialization_code": {
+                "fn": "function(properties, context) { return ''; }"
+            }
+        },
+        "STA13": {
+            "caption": "Assigned Driver ID",
+            "name": "assigned_driver_id",
+            "value": "text",
+            "initialization_code": {
+                "fn": "function(properties, context) { return ''; }"
+            }
+        },
+        "STA14": {
+            "caption": "Assigned Driver Name",
+            "name": "assigned_driver_name",
+            "value": "text",
+            "initialization_code": {
+                "fn": "function(properties, context) { return ''; }"
+            }
+        },
+        "STA15": {
+            "caption": "Last Error Message",
+            "name": "last_error",
+            "value": "text",
+            "initialization_code": {
+                "fn": "function(properties, context) { return ''; }"
+            }
+        },
+        "STA16": {
+            "caption": "AI Reasoning (JSON)",
+            "name": "ai_reasoning",
+            "value": "text",
+            "initialization_code": {
+                "fn": "function(properties, context) { return '[]'; }"
+            }
+        }
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "display": "Assign Driver",
+    "fields": {
+        "AAA": {
+            "caption": "Driver ID",
+            "name": "driver_id",
+            "rank": 0,
+            "editor": "DynamicValue",
+            "value": "text"
+        },
+        "AAB": {
+            "caption": "Driver Name",
+            "name": "driver_name",
+            "rank": 1,
+            "editor": "DynamicValue",
+            "value": "text"
+        },
+        "AAC": {
+            "caption": "Manifest ID (Optional)",
+            "name": "manifest_id",
+            "rank": 2,
+            "editor": "DynamicValue",
+            "value": "text",
+            "optional": true,
+            "doc": "If not provided, assigns to the currently active manifest"
+        }
+    }
+}

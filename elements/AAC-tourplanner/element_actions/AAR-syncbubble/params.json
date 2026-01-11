@@ -1,0 +1,14 @@
+{
+    "display": "Sync with Bubble",
+    "fields": {
+        "AAA": {
+            "caption": "Direction",
+            "name": "direction",
+            "rank": 0,
+            "editor": "Dropdown",
+            "default_val": "push",
+            "options": "push,pull",
+            "doc": "Push: Send local data to Bubble. Pull: Get data from Bubble."
+        }
+    }
+}

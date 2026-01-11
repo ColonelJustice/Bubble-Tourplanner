@@ -1,0 +1,80 @@
+{
+    "display": "Optimize Route (Server)",
+    "fields": {
+        "AAA": {
+            "caption": "Stops JSON",
+            "name": "stops_json",
+            "rank": 0,
+            "editor": "DynamicValue",
+            "value": "text",
+            "doc": "JSON array of stops with lat/lng coordinates"
+        },
+        "AAB": {
+            "caption": "Hub Latitude",
+            "name": "hub_lat",
+            "rank": 1,
+            "editor": "DynamicValue",
+            "value": "number"
+        },
+        "AAC": {
+            "caption": "Hub Longitude",
+            "name": "hub_lng",
+            "rank": 2,
+            "editor": "DynamicValue",
+            "value": "number"
+        },
+        "AAD": {
+            "caption": "OSRM Server URL",
+            "name": "osrm_url",
+            "rank": 3,
+            "editor": "DynamicValue",
+            "value": "text",
+            "default_val": "https://router.project-osrm.org"
+        },
+        "AAE": {
+            "caption": "Round Trip",
+            "name": "round_trip",
+            "rank": 4,
+            "editor": "Checkbox",
+            "default_val": true
+        }
+    },
+    "return_value": {
+        "AAA": {
+            "caption": "Optimized Stops JSON",
+            "name": "optimized_stops",
+            "rank": 0,
+            "value": "text"
+        },
+        "AAB": {
+            "caption": "Total Distance (meters)",
+            "name": "total_distance",
+            "rank": 1,
+            "value": "number"
+        },
+        "AAC": {
+            "caption": "Total Duration (seconds)",
+            "name": "total_duration",
+            "rank": 2,
+            "value": "number"
+        },
+        "AAD": {
+            "caption": "Route Geometry (Polyline)",
+            "name": "route_geometry",
+            "rank": 3,
+            "value": "text"
+        },
+        "AAE": {
+            "caption": "Success",
+            "name": "success",
+            "rank": 4,
+            "value": "boolean"
+        },
+        "AAF": {
+            "caption": "Error Message",
+            "name": "error_message",
+            "rank": 5,
+            "value": "text"
+        }
+    }
+}

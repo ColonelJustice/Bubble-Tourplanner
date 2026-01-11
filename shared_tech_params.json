@@ -2,5 +2,24 @@
     "dependencies": {
         "plugin_api_version": 4,
         "use_jquery": true
+    },
+    "plugin_headers": {
+        "html": [
+            "<link href=\"https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap\" rel=\"stylesheet\">",
+            "<script src=\"https://d3js.org/d3.v7.min.js\"></script>",
+            "<script src=\"https://cdn.jsdelivr.net/npm/sortablejs@1.15.0/Sortable.min.js\"></script>"
+        ]
+    },
+    "shared_keys": {
+        "AAK": {
+            "caption": "Google Maps API Key",
+            "name": "google_maps_api_key",
+            "type": "text"
+        },
+        "AAL": {
+            "caption": "Gemini API Key",
+            "name": "gemini_api_key",
+            "type": "text"
+        }
     }
 }
