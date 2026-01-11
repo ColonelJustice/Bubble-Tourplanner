@@ -1,0 +1,21 @@
+{
+    "display": "Get Traffic Intelligence",
+    "fields": {
+        "AAA": {
+            "caption": "City/Region",
+            "name": "city",
+            "rank": 0,
+            "editor": "DynamicValue",
+            "value": "text",
+            "doc": "City or region to check for traffic disruptions"
+        },
+        "AAB": {
+            "caption": "Include Route Impacts",
+            "name": "include_route_impacts",
+            "rank": 1,
+            "editor": "Checkbox",
+            "default_val": true,
+            "doc": "Analyze how traffic affects the current route"
+        }
+    }
+}

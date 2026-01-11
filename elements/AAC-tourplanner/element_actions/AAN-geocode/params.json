@@ -1,0 +1,12 @@
+{
+    "display": "Geocode Address",
+    "fields": {
+        "AAA": {
+            "caption": "Address",
+            "name": "address",
+            "rank": 0,
+            "editor": "DynamicValue",
+            "value": "text"
+        }
+    }
+}

@@ -1,0 +1,52 @@
+{
+    "display": "Add Stop",
+    "fields": {
+        "AAA": {
+            "caption": "Address",
+            "name": "address",
+            "rank": 0,
+            "editor": "DynamicValue",
+            "value": "text"
+        },
+        "AAB": {
+            "caption": "Latitude",
+            "name": "latitude",
+            "rank": 1,
+            "editor": "DynamicValue",
+            "value": "number",
+            "optional": true
+        },
+        "AAC": {
+            "caption": "Longitude",
+            "name": "longitude",
+            "rank": 2,
+            "editor": "DynamicValue",
+            "value": "number",
+            "optional": true
+        },
+        "AAD": {
+            "caption": "Priority",
+            "name": "priority",
+            "rank": 3,
+            "editor": "Dropdown",
+            "default_val": "medium",
+            "options": "low,medium,high"
+        },
+        "AAE": {
+            "caption": "Notes",
+            "name": "notes",
+            "rank": 4,
+            "editor": "DynamicValue",
+            "value": "text",
+            "optional": true
+        },
+        "AAF": {
+            "caption": "Stop ID (Optional)",
+            "name": "stop_id",
+            "rank": 5,
+            "editor": "DynamicValue",
+            "value": "text",
+            "optional": true
+        }
+    }
+}

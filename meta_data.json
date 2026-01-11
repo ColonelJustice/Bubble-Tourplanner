@@ -1,7 +1,10 @@
 {
     "categories": {
-        "0": "productivity"
+        "0": "productivity",
+        "1": "logistics",
+        "2": "maps"
     },
-    "description": "An empty plugin",
-    "name": "Empty Plugin"
+    "description": "AI-Powered Tour Planner for logistics operations. Features route optimization, live traffic intelligence via Gemini AI, interactive Google Maps visualization, D3 timeline sequences, manifest management, and industrial control center UI.",
+    "name": "Tour Planner Pro",
+    "plugin_api_version": "4"
 }

@@ -1,0 +1,19 @@
+{
+    "display": "Reorder Stop",
+    "fields": {
+        "AAA": {
+            "caption": "Stop ID",
+            "name": "stop_id",
+            "rank": 0,
+            "editor": "DynamicValue",
+            "value": "text"
+        },
+        "AAB": {
+            "caption": "New Index (0-based)",
+            "name": "new_index",
+            "rank": 1,
+            "editor": "DynamicValue",
+            "value": "number"
+        }
+    }
+}

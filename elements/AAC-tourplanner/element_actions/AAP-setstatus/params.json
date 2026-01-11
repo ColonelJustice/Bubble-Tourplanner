@@ -1,0 +1,20 @@
+{
+    "display": "Set Stop Status",
+    "fields": {
+        "AAA": {
+            "caption": "Stop ID",
+            "name": "stop_id",
+            "rank": 0,
+            "editor": "DynamicValue",
+            "value": "text"
+        },
+        "AAB": {
+            "caption": "Status",
+            "name": "status",
+            "rank": 1,
+            "editor": "Dropdown",
+            "default_val": "pending",
+            "options": "pending,in-progress,completed"
+        }
+    }
+}

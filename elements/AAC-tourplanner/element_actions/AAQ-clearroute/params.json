@@ -1,0 +1,13 @@
+{
+    "display": "Clear Route",
+    "fields": {
+        "AAA": {
+            "caption": "Confirm Clear",
+            "name": "confirm",
+            "rank": 0,
+            "editor": "Checkbox",
+            "default_val": false,
+            "doc": "Must be checked to clear all stops"
+        }
+    }
+}

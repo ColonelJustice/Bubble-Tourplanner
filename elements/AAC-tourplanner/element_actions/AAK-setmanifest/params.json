@@ -1,0 +1,12 @@
+{
+    "display": "Set Active Manifest",
+    "fields": {
+        "AAA": {
+            "caption": "Manifest ID",
+            "name": "manifest_id",
+            "rank": 0,
+            "editor": "DynamicValue",
+            "value": "text"
+        }
+    }
+}

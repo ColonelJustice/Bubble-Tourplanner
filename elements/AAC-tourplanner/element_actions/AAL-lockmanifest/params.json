@@ -1,0 +1,28 @@
+{
+    "display": "Lock/Unlock Manifest",
+    "fields": {
+        "AAA": {
+            "caption": "Manifest ID",
+            "name": "manifest_id",
+            "rank": 0,
+            "editor": "DynamicValue",
+            "value": "text"
+        },
+        "AAB": {
+            "caption": "Lock (set to Completed)",
+            "name": "lock",
+            "rank": 1,
+            "editor": "Checkbox",
+            "default_val": true
+        },
+        "AAC": {
+            "caption": "Security Override Code",
+            "name": "override_code",
+            "rank": 2,
+            "editor": "DynamicValue",
+            "value": "text",
+            "optional": true,
+            "doc": "Required to unlock a completed manifest"
+        }
+    }
+}
