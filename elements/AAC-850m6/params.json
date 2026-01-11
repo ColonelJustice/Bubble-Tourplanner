@@ -1,0 +1,34 @@
+{
+    "add_is_visible": true,
+    "category": "visual elements",
+    "default_dim": {
+        "height": 200,
+        "width": 400
+    },
+    "display": "Empty Element",
+    "events": {
+        "AAF": {
+            "caption": "default event",
+            "name": "default_event"
+        }
+    },
+    "fields": {
+        "AAD": {
+            "caption": "Empty Field",
+            "name": "empty_field",
+            "rank": 0
+        }
+    },
+    "icon": "ion-android-checkbox-blank",
+    "platform_type": "web",
+    "states": {
+        "AAE": {
+            "caption": "default",
+            "initialization_code": {
+                "fn": "function(properties, context) {\n\n\n\n}"
+            },
+            "name": "default",
+            "value": "text"
+        }
+    }
+}
